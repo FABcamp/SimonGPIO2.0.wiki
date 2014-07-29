@@ -2,11 +2,15 @@
 
 ![finished code](https://raw.githubusercontent.com/cineboxandrew/SimonGPIO2.0/master/Images/Scratch.gif)
 
-###Part 1
+Setting Up
+----------
 
 When you start up the raspberry pi, you will see a desktop. The raspberry pi uses an operating system called Linux, which is similar to your Windows or Mac computers at home. To open ScratchGPIO, doubleclick on its icon on the desktop. If you open the normal Scratch, you will not be able to interface with your circuit. 
 
 Once you have opened ScratchGPIO, go to file>new to clear the canvas and start a new project.
+
+Beginning the Script
+--------------------
 
 First, we must have our script start when we begin the program. From the “control” tab on the upper left, drag into the canvas the first block, which should say “when (flag) clicked”. this will mean the block of code are creating will run as soon as we hit either the little green flag on the upper right, or hit the “enter” key on the keyboard. 
 
@@ -18,6 +22,9 @@ Now the cumputer must play back the list of tones it has generated. This will st
 
 Now the human player must play back the pattern on the buttons. add another block to **set `human_player` to `true`**. For the human to be able to play the pattern, we must have the code detect when buttons are pressed, so we must work on another code block to do that. 
 
+Reading the Button Inputs
+-------------------------
+
 Drag in another "When (flag) clicked" block from the control tab. under it, **add a forever loop**, and inside it, **add an if block from the control tab**. This will check if a condition is met. add another if block inside it. These blocks have to check:
   1. *if* it is the players turn to push the buttons 
   2. *if* the button is being pushed. 
@@ -28,7 +35,8 @@ Inside these 2 Ifs, add a yellow "broadcast block "from the control tab. in its 
 
 Duplicate this block 3 times, and change the pin values, broadcast values, and values to add to player_tones to match the 4 buttons on your board using the following table:
 
-##Part 2
+Deciding Wins and Losses
+------------------------
 
 |color |number|pin name|
 |:-----|:----:|:-------|
@@ -48,6 +56,8 @@ If the player won, they should get another point, so add a block from variables 
 
 Under else, we need to end the game. from the Looks tab, add a block to say “you made a mistake” for 2 seconds. also add a "stop all" block from control. Finally, add a block to wait `1` second from the control tab, to make sure the game doesn't start playing the next pattern until the player is ready. 
 
+Adding Outputs for LEDs
+-----------------------
 
 If you play the game now, it may be difficult, because the lights aren't turning on!
 
