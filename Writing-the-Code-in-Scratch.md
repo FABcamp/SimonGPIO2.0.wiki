@@ -1,5 +1,4 @@
-
-#####Written by Andrew Cassidy for Fab-Camp 2.0, 2014
+######This page will guide you through writing the code for your simon game in the Scratch programming environment
 
 ![finished code](https://raw.githubusercontent.com/cineboxandrew/SimonGPIO2.0/master/Images/Scratch.gif)
 
