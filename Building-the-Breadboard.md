@@ -1,5 +1,4 @@
-
-######This document will guide you through the process of assembling the breadboard you will use to prototype SimonGPIO2.0. 
+######This page will guide you through the process of assembling the breadboard you will use to prototype SimonGPIO2.0. 
 
 ![Welcome To Your Doom!](https://raw.githubusercontent.com/FabCamp/SimonGPIO2.0/master/Images/BreadBoard%20Full.png)
 
