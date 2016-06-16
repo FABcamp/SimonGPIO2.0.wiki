@@ -8,33 +8,44 @@ The project is made up of several units. Students must write the scratch code fo
 
 Bill Of Materials
 -----------------
-######Materials for 30 students to build the full project, sharing breadboards (FABcamp)
+Fractional quantities indicates one package covers multiple students. This includes everything except the PCBs and the 3D printed cases. Hookup equipment, such as the DVI-HDMI adapters and power supplies, may be different depending on your environment
 
-|Product Name              |Source       |Unit Price|Quantity|Notes     |Subtotal   |
-|:-------------------------|:--------------|:-------|:---:|:------------|:----------|
-|Raspberry Pi kits        |[Amazon][1]     | $ 79.99|30 x |             |$  2,399.70|
-|Square buttons            |[Adafruit][2]  | $ 5.95 |15 x |3 of ea color|$  89.25   |
-|breadboards               |[Sparkfun][3]  | $ 5.36 |15 x |shared       |$  80.40   |
-|LEDs                      |[Sparkfun][4]  | $ 2.95 |6 x  |5 of ea color|$  17.70   |
-|resistors                 |[Sparkfun][5]  | $ 0.95 |6 x  |             |$  5.70    |
-|header                    |[Sparkfun][6]  | $ 0.95 |30 x |             |$  28.50   |
-|PCBs                      |[PentaLogix][7]| $ 16   |30 x |price varies |$  488.10  |
-|3D Cases                  |RapidTech      | $ 0    |30 x |see STL files|$  0.00    |
-|                          |               |        |     |       Total:|$  3,109.35|
+| Item                   | Source         | Product SKU  | Unit Price | Quantity  | Subtotal   |
+| ---------------------- | -------------- |:------------:| ---------- |:---------:| ---------- |
+| Raspberry Pi 3         | [Newark][1]    |    #77Y6520  | $35.00     |     1     | $35.00     |
+| Raspberry pi Case      | [Newark][17]   |    #77Y6512  | $6.99      |     1     | $6.99      |
+| Micro SD card          | [Amazon][14]   |  B01BMJ25ZA  | $7.49      |     1     | $7.49      |
+| Power Supply           | [Amazon][15]   |  B00MARDJZ4  | $10.00     |     1     | $10.00     |
+| HDMI Cable             | [Monoprice][16]|     #3871    | $2.00      |     1     | $2.00      |
+| Downgrade Cable        | [Adafruit][2]  |     #1986    | $2.95      |     1     | $2.95      |
+| HDMI-DVI adapter       | [Monoprice][3] |     #2029    | $2.28      |     1     | $2.28      |
+| Breadboard with Jumpers| [Amazon][4]    |  B008A9UP1C  | $11.69     |     1     | $11.69     |
+| Pi-Cobbler W/ Cable    | [Adafruit][5]  |    #1754     | $6.25      |     1     | $6.25      |
+| Colored Square buttons | [Adafruit][7]  |    #1010     | $5.95      |    1/3    | $1.98      |
+| Assorted LEDs (RGBY)   | [Sparkfun][8]  |   Com-12062  | $2.95      |    1/5    | $0.59      |
+| 330Ω resistors x20     | [Digikey][9]   |   330ETR-ND  | $0.01      |    1/5    | $0.01      |
+| 26 pin shrouded header | [Digikey][11]  |  ED10526-ND  | $0.40      |     1     | $0.40      |
+| Plastic Spacer         | [McMaster][12] |  #92825A005  | $6.18      |    1/5    | $1.24      |
+| 316 Steel Screw        | [McMaster][13] |  #90184a110  | $7.02      |    1/20   | $0.35      |
+| Total:                 |                |              |            |           | **$89.21** |
 
-######Materials for 30 students to build only the breadboarding portion of the project, with their own breadboards (APPcamp)
+[1]: http://www.newark.com/raspberry-pi/raspberrypi3-modb-1gb/sbc-raspberry-pi-3-mod-b-1gb-ram/dp/77Y6520
+[2]: https://www.adafruit.com/products/1986
+[3]: http://www.monoprice.com/Product?c_id=104
+[4]: http://www.amazon.com/microtivity-830-point-Experiment-Breadboard-Jumper/dp/B008A9UP1C
+[5]: http://www.adafruit.com/products/1754
+[6]: http://www.adafruit.com/products/1986
+[7]: http://www.adafruit.com/products/1010
+[8]: https://www.sparkfun.com/products/12062
+[9]: http://www.digikey.com/product-detail/en/yageo/CFR-12JR-52-330R/330ETR-ND/4162
+[10]: http://bayareacircuits.com
+[11]: http://www.digikey.com/product-detail/en/on-shore-technology-inc/302-S261/ED10526-ND/2794237
+[12]: http://www.mcmaster.com/#92825a005/=xu4ogi
+[13]: http://www.mcmaster.com/#90184a110/=xu4nd7
+[14]: http://www.amazon.com/Kingston-microSDHC-Memory-SDC4-8GBET/dp/B00200K1TS/
+[15]: http://www.amazon.com/CanaKit-Raspberry-Supply-Adapter-Charger/dp/B00MARDJZ4/
+[16]: http://www.monoprice.com/product?p_id=3951
+[17]: http://www.newark.com/multicomp/cbpiblox-wht/raspberry-pi-enclosure-abs-white/dp/77Y6512
 
-|Product Name              |Source     |Unit Price|Quantity|Notes     |Subtotal   |
-|:-------------------------|:------------|:-------|:---:|:------------|:----------|
-|Raspberry Pi kits         |[Amazon][1]  | $ 79.99|30 x |             |$  2,399.70|
-|Square buttons            |[Adafruit][2]| $ 5.95 |10 x |3 of ea color|$  59.50   |
-|breadboards               |[Sparkfun][3]| $ 5.36 |30 x |             |$  160.80  |
-|                          |             |        |     |       Total:|$  2,620.00|
-
-[1]: http://www.amazon.com/CanaKit-Raspberry-Ultimate-Starter-Components/dp/B00G1PNG54
-[2]: http://www.adafruit.com/products/1010
-[3]: https://www.sparkfun.com/products/12615
-[4]: https://www.sparkfun.com/products/12062
-[5]: https://www.sparkfun.com/products/11507
-[6]: https://www.sparkfun.com/products/11490
+ For the Soldering section, some parts can be reused from Breadboard section of the project. PCB costs will depend on your fabhouse. We got 65 for $500 from [Bay Area Circuits][10]. You will also need solder, soldering irons, copper wick, etc. Make sure to buy extra components in case some get destroyed during assembly!
 [7]: http://www.pentalogix.com
